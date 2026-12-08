@@ -57308,8 +57308,8 @@ var getInputs = () => {
 };
 
 // src/version.ts
-var ACTION_VERSION = "1.0.11";
-var SDK_VERSION = "0.38.7";
+var ACTION_VERSION = "1.0.12";
+var SDK_VERSION = "0.38.8";
 var RULES_VERSION = "0.35.2";
 
 // src/markdown.ts
